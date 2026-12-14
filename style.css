@@ -1,0 +1,655 @@
+/* =====================================================
+   TAMIL VIRUNDHU - style.css
+   Colors used:
+   Maroon  #5a0f1b   Cream  #fff6e0   Gold  #d4a017
+   Green   #1f4d2b   White  #ffffff
+   ===================================================== */
+
+
+/* ---------- 1. BASIC RESET AND BODY ---------- */
+/* Element selector: styles every element in the list */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   /* width includes padding and border (box model) */
+}
+
+html {
+    scroll-behavior: smooth;  /* smooth scrolling when a nav link is clicked */
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #3b2a20;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;           /* block: image takes its own line */
+    width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+
+/* ---------- 2. HEADER AND NAVIGATION ---------- */
+#top-header {                 /* ID selector */
+    background-color: #5a0f1b;
+    border-bottom: 4px solid #d4a017;
+    position: relative;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;   /* logo on left, links on right */
+    align-items: center;
+    flex-wrap: wrap;                  /* lets items go to next line on small screens */
+    padding: 15px 40px;
+}
+
+.logo {                               /* Class selector */
+    color: #d4a017;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    font-size: 30px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #fff6e0;
+    font-size: 17px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #d4a017;
+    color: #5a0f1b;
+}
+
+
+/* ---------- 3. HOME SECTION ---------- */
+#home {
+    /* background image with a dark layer on top so text is easy to read */
+    background-image: linear-gradient(rgba(60, 5, 15, 0.65), rgba(60, 5, 15, 0.65)),
+                      url("https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1600&q=80");
+    background-color: #5a0f1b;        /* shown if the image does not load */
+    background-size: cover;
+    background-position: center;
+    height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.home-content {
+    width: 70%;
+    color: #ffffff;
+}
+
+.home-content h1 {
+    font-size: 50px;
+    color: #d4a017;
+    margin-bottom: 10px;
+}
+
+.home-content h2 {
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;            /* inline-block: sits in a line but accepts width/padding */
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-gold {
+    background-color: #d4a017;
+    color: #5a0f1b;
+}
+
+.btn-light {
+    background-color: #ffffff;
+    color: #5a0f1b;
+}
+
+.btn:hover {
+    transform: scale(1.07);
+    background-color: #fff6e0;
+}
+
+
+/* ---------- 4. COMMON SECTION STYLES ---------- */
+.page-section {
+    padding: 60px 40px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    color: #5a0f1b;
+}
+
+.white-text {
+    color: #ffffff;
+}
+
+.gold-line {
+    width: 120px;
+    height: 4px;
+    background-color: #d4a017;
+    border: none;
+    margin: 10px auto 40px auto;      /* auto left/right margin centers the line */
+}
+
+.cream-bg {
+    background-color: #fff6e0;
+}
+
+.green-bg {
+    background-color: #1f4d2b;
+}
+
+
+/* ---------- 5. ABOUT US ---------- */
+.about-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-image img {
+    height: 380px;
+    object-fit: cover;                /* crops the image neatly to fit the box */
+    border: 6px solid #d4a017;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-text h3 {
+    color: #5a0f1b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.about-text h4 {
+    color: #1f4d2b;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.about-text h5 {
+    color: #1f4d2b;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.about-text h6 {
+    color: #8a6d1d;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+
+/* ---------- 6. FOOD MENU ---------- */
+.category-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px auto 25px auto;
+    padding: 8px 25px;
+    width: fit-content;
+    border-radius: 30px;
+    color: #ffffff;
+    background-color: #5a0f1b;
+}
+
+.veg-title {
+    background-color: #1f4d2b;
+}
+
+.nonveg-title {
+    background-color: #8b1a1a;
+}
+
+.bev-title {
+    background-color: #b8860b;
+}
+
+/* Flexbox: places the cards in rows and wraps them to the next row when needed */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.food-card {
+    width: 280px;
+    background-color: #ffffff;
+    border: 1px solid #e6d3a3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.food-card img {
+    height: 190px;
+    object-fit: cover;
+    background-color: #e6d3a3;        /* shown if the image does not load */
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-body h4 {
+    font-size: 21px;
+    color: #5a0f1b;
+    margin-bottom: 5px;
+}
+
+.card-body h3 {
+    font-size: 24px;
+    color: #5a0f1b;
+    margin-bottom: 5px;
+}
+
+.price {
+    display: inline;                  /* inline: only as wide as its text */
+    font-size: 20px;
+    font-weight: bold;
+    color: #1f4d2b;
+}
+
+
+/* ---------- 7. TABLES (price list and opening hours) ---------- */
+.table-box {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 15px;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    color: #5a0f1b;
+    padding: 8px;
+}
+
+th {
+    background-color: #5a0f1b;
+    color: #d4a017;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e6d3a3;
+}
+
+tr:hover td {
+    background-color: #fff6e0;
+}
+
+
+/* ---------- 8. SPECIAL DISHES ---------- */
+.special-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.special-card {
+    position: relative;               /* the "Must Try" label is placed inside this box */
+    width: 520px;
+    background-color: #ffffff;
+    border: 3px solid #d4a017;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+}
+
+.special-card:hover {
+    transform: scale(1.03);
+}
+
+.special-card img {
+    height: 300px;
+    object-fit: cover;
+    background-color: #e6d3a3;
+}
+
+.must-try {
+    position: absolute;               /* placed at the top-left corner of .special-card */
+    top: 15px;
+    left: 15px;
+    background-color: #b3001b;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+.offer-box {
+    max-width: 700px;
+    margin: 40px auto 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff6e0;
+    border: 2px dashed #d4a017;
+    border-radius: 10px;
+}
+
+
+/* ---------- 9. WHY CHOOSE US ---------- */
+.why-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.why-box {
+    width: 210px;
+    padding: 20px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border-bottom: 5px solid #d4a017;
+    transition: transform 0.3s;
+}
+
+.why-box:hover {
+    transform: translateY(-6px);
+}
+
+.why-icon {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.why-box h4 {
+    color: #5a0f1b;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.steps-box {
+    max-width: 500px;
+    margin: 40px auto 0 auto;
+    padding: 20px 30px;
+    color: #ffffff;
+    border: 2px solid #d4a017;
+    border-radius: 12px;
+}
+
+.steps-box h3 {
+    color: #d4a017;
+    margin-bottom: 10px;
+}
+
+.steps-box ol {
+    padding-left: 20px;
+}
+
+
+/* ---------- 10. CONTACT US ---------- */
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.contact-info h3,
+.contact-form h3 {
+    color: #5a0f1b;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.internal-note {                      /* colour of this text is set in the internal CSS in index.html */
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 4px 0;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #d4a017;
+    border-radius: 6px;
+    background-color: #fffdf6;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #5a0f1b;
+    outline: none;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #5a0f1b;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1f4d2b;
+}
+
+
+/* ---------- 11. FOOTER ---------- */
+#footer {
+    background-color: #3a0a12;
+    color: #fff6e0;
+    padding: 40px 40px 15px 40px;
+    border-top: 4px solid #d4a017;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-box h3,
+.footer-box h4 {
+    color: #d4a017;
+    margin-bottom: 10px;
+}
+
+.footer-box li {
+    margin-bottom: 5px;
+}
+
+.footer-box a {
+    color: #fff6e0;
+}
+
+.footer-box a:hover {
+    color: #d4a017;
+    text-decoration: underline;
+}
+
+#footer hr {
+    border: none;
+    border-top: 1px solid #d4a017;
+    margin: 25px 0 10px 0;
+}
+
+.copyright {
+    text-align: center;
+}
+
+
+/* ---------- 12. RESPONSIVE DESIGN (MEDIA QUERIES) ---------- */
+/* Tablet: screens 900px wide or smaller */
+@media (max-width: 900px) {
+    #navbar {
+        justify-content: center;
+        padding: 15px 20px;
+    }
+
+    .home-content {
+        width: 90%;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .special-card {
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .page-section {
+        padding: 50px 20px;
+    }
+}
+
+/* Mobile: screens 600px wide or smaller */
+@media (max-width: 600px) {
+    .nav-links {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    #home {
+        height: 480px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    .home-content p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .food-card {
+        width: 100%;
+    }
+
+    .special-card img {
+        height: 220px;
+    }
+
+    .footer-container {
+        flex-direction: column;    /* stack the footer boxes one below the other */
+        text-align: center;
+    }
+}

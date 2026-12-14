@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- meta tags give the browser basic information about the page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tamil Virundhu - South Indian Vegetarian and Non-Vegetarian Restaurant">
+    <title>Tamil Virundhu - South Indian Restaurant</title>
+
+    <!-- External CSS: the main styles are in style.css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS: a very small example written inside the HTML file -->
+    <style>
+        .internal-note {
+            color: darkgreen;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER AND NAVIGATION BAR ================= -->
+    <header id="top-header">
+        <nav id="navbar">
+            <div class="logo">
+                <span class="logo-icon">&#127835;</span>
+                <span class="logo-text">TAMIL VIRUNDHU</span>
+            </div>
+            <ul class="nav-links">
+                <!-- href="#home" jumps to the element that has id="home" -->
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#special">Special Dishes</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ================= HOME SECTION ================= -->
+        <section id="home">
+            <div class="home-content">
+                <h1>Vanakkam! Welcome to Tamil Virundhu</h1>
+                <h2>A Feast of Traditional South Indian Taste</h2>
+                <p>
+                    From soft idlis and crispy dosas to spicy Chettinad curries and
+                    fragrant biryani, every dish is cooked the way our grandmothers made it.<br>
+                    Sit down, relax and enjoy a real <em>Tamil virundhu</em> (feast).
+                </p>
+                <div class="button-group">
+                    <a href="#menu" class="btn btn-gold">Explore Menu</a>
+                    <a href="#contact" class="btn btn-light">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT US SECTION ================= -->
+        <section id="about" class="page-section">
+            <h2 class="section-title">About Us</h2>
+            <hr class="gold-line">
+
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=700&q=80"
+                         alt="South Indian meals served on a banana leaf">
+                </div>
+
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>
+                        <strong>Tamil Virundhu</strong> started in <b>1995</b> as a small family
+                        kitchen in Madurai. Today we serve both vegetarian and non-vegetarian
+                        South Indian food to hundreds of happy families every week.
+                    </p>
+
+                    <h4>What Makes Us Special</h4>
+                    <p>
+                        We use fresh vegetables, freshly ground masalas and
+                        <u>traditional cooking methods</u> such as stone grinding, clay pot
+                        cooking and slow cooking on a wood fire.
+                    </p>
+
+                    <h5>Customer Satisfaction</h5>
+                    <p>
+                        Your smile is our biggest reward. We listen to every customer and try to
+                        make each visit better than the last one.
+                    </p>
+
+                    <h6><small>Serving happiness since 1995</small></h6>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FOOD MENU SECTION ================= -->
+        <section id="menu" class="page-section cream-bg">
+            <h2 class="section-title">Our Food Menu</h2>
+            <hr class="gold-line">
+
+            <!-- ---------- Vegetarian ---------- -->
+            <h3 class="category-title veg-title">Vegetarian Food</h3>
+            <div class="card-container">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=500&q=80" alt="Idli with sambar">
+                    <div class="card-body">
+                        <h4>Idli</h4>
+                        <p>Soft steamed rice cakes with sambar and coconut chutney.</p>
+                        <span class="price">&#8377;40</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80" alt="Crispy dosa">
+                    <div class="card-body">
+                        <h4>Dosa</h4>
+                        <p>Thin and crispy dosa served with chutney and sambar.</p>
+                        <span class="price">&#8377;60</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=500&q=80" alt="Ven Pongal">
+                    <div class="card-body">
+                        <h4>Pongal</h4>
+                        <p>Creamy rice and moong dal cooked with pepper, cumin and ghee.</p>
+                        <span class="price">&#8377;55</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&q=80" alt="Puffed poori with potato masala">
+                    <div class="card-body">
+                        <h4>Poori</h4>
+                        <p>Golden puffed poori with hot potato masala.</p>
+                        <span class="price">&#8377;65</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="South Indian meals">
+                    <div class="card-body">
+                        <h4>South Indian Meals</h4>
+                        <p>Rice, sambar, rasam, poriyal, kootu, curd and payasam.</p>
+                        <span class="price">&#8377;120</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Paneer masala">
+                    <div class="card-body">
+                        <h4>Paneer Masala</h4>
+                        <p>Soft paneer cubes in a rich tomato and onion gravy.</p>
+                        <span class="price">&#8377;150</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- ---------- Non-Vegetarian ---------- -->
+            <h3 class="category-title nonveg-title">Non-Vegetarian Food</h3>
+            <div class="card-container">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Chicken biryani">
+                    <div class="card-body">
+                        <h4>Chicken Biryani</h4>
+                        <p>Seeraga samba rice cooked with juicy chicken and spices.</p>
+                        <span class="price">&#8377;180</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500&q=80" alt="Mutton biryani">
+                    <div class="card-body">
+                        <h4>Mutton Biryani</h4>
+                        <p>Slow-cooked mutton pieces layered with fragrant rice.</p>
+                        <span class="price">&#8377;240</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80" alt="Chicken 65">
+                    <div class="card-body">
+                        <h4>Chicken 65</h4>
+                        <p>Spicy deep-fried chicken with curry leaves and green chilli.</p>
+                        <span class="price">&#8377;160</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Chicken Chettinad">
+                    <div class="card-body">
+                        <h4>Chicken Chettinad</h4>
+                        <p>Hot and aromatic curry made with freshly ground Chettinad masala.</p>
+                        <span class="price">&#8377;190</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=500&q=80" alt="Fish fry">
+                    <div class="card-body">
+                        <h4>Fish Fry</h4>
+                        <p>Fresh fish marinated in red masala and shallow fried.</p>
+                        <span class="price">&#8377;200</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Mutton curry">
+                    <div class="card-body">
+                        <h4>Mutton Curry</h4>
+                        <p>Tender mutton cooked slowly in a thick, spicy gravy.</p>
+                        <span class="price">&#8377;260</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- ---------- Beverages ---------- -->
+            <h3 class="category-title bev-title">Beverages</h3>
+            <div class="card-container">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&q=80" alt="Filter coffee">
+                    <div class="card-body">
+                        <h4>Filter Coffee</h4>
+                        <p>Strong, frothy coffee made with fresh decoction and milk.</p>
+                        <span class="price">&#8377;30</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=500&q=80" alt="Fresh lime juice">
+                    <div class="card-body">
+                        <h4>Fresh Lime Juice</h4>
+                        <p>Cool and refreshing lime juice, sweet or salted.</p>
+                        <span class="price">&#8377;40</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=500&q=80" alt="Rose milk">
+                    <div class="card-body">
+                        <h4>Rose Milk</h4>
+                        <p>Chilled milk with sweet rose syrup.</p>
+                        <span class="price">&#8377;50</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=500&q=80" alt="Badam milk">
+                    <div class="card-body">
+                        <h4>Badam Milk</h4>
+                        <p>Warm milk with almonds, saffron and cardamom.</p>
+                        <span class="price">&#8377;60</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- ---------- Price list table ---------- -->
+            <h3 class="category-title">Quick Price List</h3>
+            <div class="table-box">
+                <table>
+                    <caption>Popular Items and Prices</caption>
+                    <tr>
+                        <th>Item</th>
+                        <th>Type</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>Dosa</td>
+                        <td>Vegetarian</td>
+                        <td>&#8377;60</td>
+                    </tr>
+                    <tr>
+                        <td>South Indian Meals</td>
+                        <td>Vegetarian</td>
+                        <td>&#8377;120</td>
+                    </tr>
+                    <tr>
+                        <td>Chicken Biryani</td>
+                        <td>Non-Vegetarian</td>
+                        <td>&#8377;180</td>
+                    </tr>
+                    <tr>
+                        <td>Fish Fry</td>
+                        <td>Non-Vegetarian</td>
+                        <td>&#8377;200</td>
+                    </tr>
+                    <tr>
+                        <td>Filter Coffee</td>
+                        <td>Beverage</td>
+                        <td>&#8377;30</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- ================= SPECIAL DISHES SECTION ================= -->
+        <section id="special" class="page-section">
+            <h2 class="section-title">Special Dishes</h2>
+            <hr class="gold-line">
+
+            <div class="special-container">
+
+                <article class="special-card">
+                    <span class="must-try">Must Try</span>
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800&q=80" alt="Mutton biryani">
+                    <div class="card-body">
+                        <h3>Dindigul Mutton Biryani</h3>
+                        <p>Our best seller. Small-grain rice and tender mutton cooked on dum.</p>
+                        <span class="price">&#8377;260</span>
+                    </div>
+                </article>
+
+                <article class="special-card">
+                    <span class="must-try">Must Try</span>
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80" alt="Chicken Chettinad">
+                    <div class="card-body">
+                        <h3>Chettinad Chicken</h3>
+                        <p>Fiery curry with stone-ground spices. Perfect with parotta.</p>
+                        <span class="price">&#8377;190</span>
+                    </div>
+                </article>
+
+                <article class="special-card">
+                    <span class="must-try">Must Try</span>
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80" alt="Banana leaf meals">
+                    <div class="card-body">
+                        <h3>Banana Leaf Meals</h3>
+                        <p>A full traditional meal served on a fresh banana leaf.</p>
+                        <span class="price">&#8377;150</span>
+                    </div>
+                </article>
+
+                <article class="special-card">
+                    <span class="must-try">Must Try</span>
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=80" alt="Fish fry">
+                    <div class="card-body">
+                        <h3>Spicy Fish Fry</h3>
+                        <p>Crispy outside, soft inside. Made fresh every morning.</p>
+                        <span class="price">&#8377;200</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- aside: extra side information -->
+            <aside class="offer-box">
+                <p><strong>Weekend Offer:</strong> Order any biryani on Saturday or Sunday and get a
+                    <b>free Rose Milk</b>!</p>
+                <!-- Inline CSS example: style written directly inside the tag -->
+                <p style="color: maroon; font-style: italic;">Offer valid for dine-in only.</p>
+            </aside>
+        </section>
+
+        <!-- ================= WHY CHOOSE US SECTION ================= -->
+        <section id="why-us" class="page-section green-bg">
+            <h2 class="section-title white-text">Why Choose Us</h2>
+            <hr class="gold-line">
+
+            <div class="why-container">
+                <div class="why-box">
+                    <span class="why-icon">&#127807;</span>
+                    <h4>Fresh Ingredients</h4>
+                    <p>Vegetables and meat are bought fresh every day.</p>
+                </div>
+                <div class="why-box">
+                    <span class="why-icon">&#127859;</span>
+                    <h4>Traditional Taste</h4>
+                    <p>Authentic recipes passed down in our family.</p>
+                </div>
+                <div class="why-box">
+                    <span class="why-icon">&#10024;</span>
+                    <h4>Hygienic Kitchen</h4>
+                    <p>A clean kitchen and clean dining area at all times.</p>
+                </div>
+                <div class="why-box">
+                    <span class="why-icon">&#8377;</span>
+                    <h4>Affordable Prices</h4>
+                    <p>Great food that fits every family's budget.</p>
+                </div>
+                <div class="why-box">
+                    <span class="why-icon">&#128522;</span>
+                    <h4>Friendly Service</h4>
+                    <p>Our staff welcomes you like family.</p>
+                </div>
+            </div>
+
+            <!-- Ordered list example -->
+            <div class="steps-box">
+                <h3>How to Enjoy Your Visit</h3>
+                <ol>
+                    <li>Walk in and take a seat.</li>
+                    <li>Choose your favourite dishes from the menu.</li>
+                    <li>Enjoy your hot, fresh food.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT US SECTION ================= -->
+        <section id="contact" class="page-section cream-bg">
+            <h2 class="section-title">Contact Us</h2>
+            <hr class="gold-line">
+
+            <div class="contact-wrapper">
+
+                <!-- Left side: contact details and opening hours -->
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <p><strong>Address:</strong> 45, Meenakshi Street, Anna Nagar, Madurai - 625020</p>
+                    <p><strong>Phone:</strong> +91 98765 43210</p>
+                    <p><strong>Email:</strong> hello@tamilvirundhu.example</p>
+
+                    <table>
+                        <caption>Opening Hours</caption>
+                        <tr>
+                            <th>Day</th>
+                            <th>Time</th>
+                        </tr>
+                        <tr>
+                            <td>Monday - Friday</td>
+                            <td>7:00 AM - 10:30 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>7:00 AM - 11:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>8:00 AM - 11:00 PM</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Right side: contact form -->
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form action="#" method="post">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name">
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email">
+
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+
+                        <label for="reason">Reason for Contact</label>
+                        <select id="reason" name="reason">
+                            <option value="feedback">Feedback</option>
+                            <option value="booking">Table Booking</option>
+                            <option value="party">Party Order</option>
+                        </select>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+
+                        <button type="submit">Submit</button>
+                    </form>
+                    <p class="internal-note">We will reply within 24 hours.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>TAMIL VIRUNDHU</h3>
+                <p>South Indian Veg &amp; Non-Veg Restaurant</p>
+            </div>
+
+            <div class="footer-box">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#special">Special Dishes</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h4>Contact</h4>
+                <p>45, Meenakshi Street, Madurai</p>
+                <p>+91 98765 43210</p>
+                <p>hello@tamilvirundhu.example</p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright"><small>&copy; 2026 Tamil Virundhu. All rights reserved.</small></p>
+    </footer>
+
+</body>
+
+</html>
